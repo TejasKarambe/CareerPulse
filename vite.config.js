@@ -5,5 +5,5 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: './', // Essential for GitHub Pages relative asset paths
+  base: "/CareerPulse/", // Essential for GitHub Pages relative asset paths
 })
